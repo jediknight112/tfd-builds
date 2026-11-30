@@ -37,13 +37,13 @@
     "@tailwindcss/postcss": "^4.3.5",
     "concurrently": "^10.0.7",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.1",
-    "postcss": "^8.5.33",
+    "lint-staged": "^17.6.2",
+    "postcss": "^8.5.34",
     "prettier": "^3.10.1",
     "tailwindcss": "^4.2.1",
-    "vite": "^8.3.8",
-    "vitest": "^5.1.1",
-    "wrangler": "^4.165.0",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.169.0",
     "yaml": "^2.9.1"
   },
   "dependencies": {
